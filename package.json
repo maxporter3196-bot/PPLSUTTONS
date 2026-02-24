@@ -1,0 +1,9 @@
+{
+  "name": "pplsuttons",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sutton's Nurseries Order Management System",
+  "devDependencies": {
+    "htmlhint": "^1.1.4"
+  }
+}
